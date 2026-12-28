@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "2026.12.28l",
+  "versionCode": 9,
+  "versionName": "2026.12.28m",
   "apkUrl": "https://github.com/hayatotsui-DF/barcode-count/raw/main/Scanner.apk",
-  "notes": "New Settings (gear icon): pick woman or man voice for the Spanish wrong-SKU alert. Both voices are soft and clear."
+  "notes": "Fresh start: closing the app clears the count, opening it again starts at zero."
 }
