@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "2026.12.28n",
+  "versionCode": 11,
+  "versionName": "2026.12.28o",
   "apkUrl": "https://github.com/hayatotsui-DF/barcode-count/raw/main/Scanner.apk",
-  "notes": "Settings now offers alert language: Spanish, Cantonese, or English, each with woman or man voice."
+  "notes": "All alert voices (Spanish, Cantonese, English) now speak a little faster."
 }
