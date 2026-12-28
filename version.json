@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "2026.12.28j",
+  "versionCode": 7,
+  "versionName": "2026.12.28k",
   "apkUrl": "https://github.com/hayatotsui-DF/barcode-count/raw/main/Scanner.apk",
-  "notes": "Compatibility: works with more PDA scanner brands (keyboard and broadcast output) and older Android versions."
+  "notes": "Mixed SKU alert now speaks in Spanish: SKU incorrecto."
 }
