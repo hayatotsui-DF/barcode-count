@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "2026.12.28i",
+  "versionCode": 6,
+  "versionName": "2026.12.28j",
   "apkUrl": "https://github.com/hayatotsui-DF/barcode-count/raw/main/Scanner.apk",
-  "notes": "Fix: hardware scan button input is now captured directly, so scans count even if the input box loses focus."
+  "notes": "Compatibility: works with more PDA scanner brands (keyboard and broadcast output) and older Android versions."
 }
