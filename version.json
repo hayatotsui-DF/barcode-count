@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "2026.12.28o",
+  "versionCode": 12,
+  "versionName": "2026.12.28p",
   "apkUrl": "https://github.com/hayatotsui-DF/barcode-count/raw/main/Scanner.apk",
-  "notes": "All alert voices (Spanish, Cantonese, English) now speak a little faster."
+  "notes": "Settings: new No voice option for the wrong-SKU alert (orange bar and vibration still work)."
 }
