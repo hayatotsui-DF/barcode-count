@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "2026.12.28h",
+  "versionCode": 5,
+  "versionName": "2026.12.28i",
   "apkUrl": "https://github.com/hayatotsui-DF/barcode-count/raw/main/Scanner.apk",
-  "notes": "Auto-update is on: the app now asks you to update when a new version is ready."
+  "notes": "Fix: hardware scan button input is now captured directly, so scans count even if the input box loses focus."
 }
