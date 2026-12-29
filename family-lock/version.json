@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "2026.12.29f",
+  "versionCode": 7,
+  "versionName": "2026.12.29g",
   "apkUrl": "https://github.com/hayatotsui-DF/barcode-count/raw/main/family-lock/FamilyLock.apk",
-  "notes": "Kid tablet: 1-click SELECT ALL + BLOCK NOW, or pick games yourself and BLOCK SELECTED NOW."
+  "notes": "Kid tablet now auto-updates in the background with no prompt (one-time install permission)."
 }
