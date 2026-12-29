@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "versionName": "2026.12.29c",
+  "versionCode": 4,
+  "versionName": "2026.12.29d",
   "apkUrl": "https://github.com/hayatotsui-DF/barcode-count/raw/main/family-lock/FamilyLock.apk",
-  "notes": "Select all games: kid tablet picker gets SELECT ALL / Clear all, parent phone gets a BLOCK ALL GAMES button."
+  "notes": "Lock with your own message: parent writes a message, kid tablet locks and shows it big on screen."
 }
