@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "2026.12.29d",
+  "versionCode": 5,
+  "versionName": "2026.12.29e",
   "apkUrl": "https://github.com/hayatotsui-DF/barcode-count/raw/main/family-lock/FamilyLock.apk",
-  "notes": "Lock with your own message: parent writes a message, kid tablet locks and shows it big on screen."
+  "notes": "Preset lock messages: tap a preset to lock right away, type your own, or save your own preset."
 }
