@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "2026.12.29j",
+  "versionCode": 11,
+  "versionName": "2026.12.29k",
   "apkUrl": "https://github.com/hayatotsui-DF/barcode-count/raw/main/family-lock/FamilyLock.apk",
-  "notes": "Fix: blink/countdown/lock message now draw over the game (Android was blocking the pop-up screen). Tablet confirms each command to the parent phone."
+  "notes": "Fix ALLOW ALL GAMES: clears blocked list, cancels countdown, removes lock screen overlay. Tablet reply shows blocking state."
 }
