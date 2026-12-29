@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "2026.12.29i",
+  "versionCode": 10,
+  "versionName": "2026.12.29j",
   "apkUrl": "https://github.com/hayatotsui-DF/barcode-count/raw/main/family-lock/FamilyLock.apk",
-  "notes": "Warn before locking: choose Now/30s/1m/3m/5m, kid tablet blinks once, counts down top-right, then locks."
+  "notes": "Fix: blink/countdown/lock message now draw over the game (Android was blocking the pop-up screen). Tablet confirms each command to the parent phone."
 }
