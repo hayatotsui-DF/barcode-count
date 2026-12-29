@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "2026.12.29e",
+  "versionCode": 6,
+  "versionName": "2026.12.29f",
   "apkUrl": "https://github.com/hayatotsui-DF/barcode-count/raw/main/family-lock/FamilyLock.apk",
-  "notes": "Preset lock messages: tap a preset to lock right away, type your own, or save your own preset."
+  "notes": "Kid tablet: 1-click SELECT ALL + BLOCK NOW, or pick games yourself and BLOCK SELECTED NOW."
 }
