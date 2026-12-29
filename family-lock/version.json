@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "2026.12.29g",
+  "versionCode": 8,
+  "versionName": "2026.12.29h",
   "apkUrl": "https://github.com/hayatotsui-DF/barcode-count/raw/main/family-lock/FamilyLock.apk",
-  "notes": "Kid tablet now auto-updates in the background with no prompt (one-time install permission)."
+  "notes": "App renamed to HAYATO LINK. Same app, all settings kept."
 }
