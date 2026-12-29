@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "2026.12.29h",
+  "versionCode": 9,
+  "versionName": "2026.12.29i",
   "apkUrl": "https://github.com/hayatotsui-DF/barcode-count/raw/main/family-lock/FamilyLock.apk",
-  "notes": "App renamed to HAYATO LINK. Same app, all settings kept."
+  "notes": "Warn before locking: choose Now/30s/1m/3m/5m, kid tablet blinks once, counts down top-right, then locks."
 }
