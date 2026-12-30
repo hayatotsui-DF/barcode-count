@@ -1,6 +1,6 @@
 {
-  "versionCode": 22,
-  "versionName": "2026.12.29v",
+  "versionCode": 23,
+  "versionName": "2026.12.29w",
   "apkUrl": "https://github.com/hayatotsui-DF/barcode-count/raw/main/family-lock/FamilyLock.apk",
-  "notes": "Multi kid tablets: editable tablet name on each, parent chooses ALL tablets or one by name."
+  "notes": "Identify selected tablet: that tablet blinks its name and vibrates so you can verify each kid's device."
 }
