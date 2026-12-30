@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "2026.12.29l",
+  "versionCode": 13,
+  "versionName": "2026.12.29m",
   "apkUrl": "https://github.com/hayatotsui-DF/barcode-count/raw/main/family-lock/FamilyLock.apk",
-  "notes": "Update check no longer fooled by server cache; ALLOW ALL also unblocks older tablet versions."
+  "notes": "Fix tablet not replying: backup command channel every 10 seconds, dead-connection reconnect, longer parent wait."
 }
