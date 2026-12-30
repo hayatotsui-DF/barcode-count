@@ -1,6 +1,6 @@
 {
-  "versionCode": 20,
-  "versionName": "2026.12.29t",
+  "versionCode": 21,
+  "versionName": "2026.12.29u",
   "apkUrl": "https://github.com/hayatotsui-DF/barcode-count/raw/main/family-lock/FamilyLock.apk",
-  "notes": "Settings stays open; only HAYATO LINK uninstall / Device Admin / Accessibility screens are parent-only."
+  "notes": "Settings open, only uninstall blocked. Update check uses GitHub API so it cannot say up to date on a stale copy."
 }
