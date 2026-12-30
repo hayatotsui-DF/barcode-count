@@ -1,6 +1,6 @@
 {
-  "versionCode": 18,
-  "versionName": "2026.12.29r",
+  "versionCode": 19,
+  "versionName": "2026.12.29s",
   "apkUrl": "https://github.com/hayatotsui-DF/barcode-count/raw/main/family-lock/FamilyLock.apk",
-  "notes": "END GAME + LOCK sends end-game first, then lock command directly after, until tablet confirms."
+  "notes": "Tablet screen shows Device Admin and Settings guard status; Done re-locks Settings immediately."
 }
