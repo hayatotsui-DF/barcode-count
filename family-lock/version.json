@@ -1,6 +1,6 @@
 {
-  "versionCode": 16,
-  "versionName": "2026.12.29p",
+  "versionCode": 17,
+  "versionName": "2026.12.29q",
   "apkUrl": "https://github.com/hayatotsui-DF/barcode-count/raw/main/family-lock/FamilyLock.apk",
-  "notes": "Warning before lock resends until tablet confirms; warning toast + notification always shown; blink again at 10 seconds."
+  "notes": "END GAME button now ends the game AND locks the tablet automatically."
 }
