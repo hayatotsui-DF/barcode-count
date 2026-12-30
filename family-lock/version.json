@@ -1,6 +1,6 @@
 {
-  "versionCode": 14,
-  "versionName": "2026.12.29n",
+  "versionCode": 15,
+  "versionName": "2026.12.29o",
   "apkUrl": "https://github.com/hayatotsui-DF/barcode-count/raw/main/family-lock/FamilyLock.apk",
-  "notes": "Parent ALLOW ALL GAMES resends until tablet confirms; tablet backup channel checks every 10 seconds."
+  "notes": "Anti-uninstall: kids opening Android Settings or uninstall screen are sent home; parent PIN unlocks Settings for 5 minutes."
 }
