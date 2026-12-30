@@ -1,6 +1,6 @@
 {
-  "versionCode": 25,
-  "versionName": "2026.12.30b",
+  "versionCode": 26,
+  "versionName": "2026.12.30c",
   "apkUrl": "https://github.com/hayatotsui-DF/barcode-count/raw/main/family-lock/FamilyLock.apk",
-  "notes": "Choose tablet list shows each tablet name with its unique device code and the family code under it."
+  "notes": "Updates install automatically in background on phone and tablets, then the app reopens itself."
 }
