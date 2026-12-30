@@ -1,6 +1,6 @@
 {
-  "versionCode": 17,
-  "versionName": "2026.12.29q",
+  "versionCode": 18,
+  "versionName": "2026.12.29r",
   "apkUrl": "https://github.com/hayatotsui-DF/barcode-count/raw/main/family-lock/FamilyLock.apk",
-  "notes": "END GAME button now ends the game AND locks the tablet automatically."
+  "notes": "END GAME + LOCK sends end-game first, then lock command directly after, until tablet confirms."
 }
