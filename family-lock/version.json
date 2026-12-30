@@ -1,6 +1,6 @@
 {
-  "versionCode": 19,
-  "versionName": "2026.12.29s",
+  "versionCode": 20,
+  "versionName": "2026.12.29t",
   "apkUrl": "https://github.com/hayatotsui-DF/barcode-count/raw/main/family-lock/FamilyLock.apk",
-  "notes": "Tablet screen shows Device Admin and Settings guard status; Done re-locks Settings immediately."
+  "notes": "Settings stays open; only HAYATO LINK uninstall / Device Admin / Accessibility screens are parent-only."
 }
