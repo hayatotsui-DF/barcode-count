@@ -1,6 +1,6 @@
 {
-  "versionCode": 27,
-  "versionName": "2026.12.30d",
+  "versionCode": 28,
+  "versionName": "2026.12.30e",
   "apkUrl": "https://github.com/hayatotsui-DF/barcode-count/raw/main/family-lock/FamilyLock.apk",
-  "notes": "Parent can remove a kid tablet from the Choose tablet list."
+  "notes": "Remove/reset now truly unlinks tablets from the family code, start from zero."
 }
