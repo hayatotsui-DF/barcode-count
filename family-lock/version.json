@@ -1,6 +1,6 @@
 {
-  "versionCode": 13,
-  "versionName": "2026.12.29m",
+  "versionCode": 14,
+  "versionName": "2026.12.29n",
   "apkUrl": "https://github.com/hayatotsui-DF/barcode-count/raw/main/family-lock/FamilyLock.apk",
-  "notes": "Fix tablet not replying: backup command channel every 10 seconds, dead-connection reconnect, longer parent wait."
+  "notes": "Parent ALLOW ALL GAMES resends until tablet confirms; tablet backup channel checks every 10 seconds."
 }
