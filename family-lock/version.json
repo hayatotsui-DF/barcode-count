@@ -1,6 +1,6 @@
 {
-  "versionCode": 23,
-  "versionName": "2026.12.29w",
+  "versionCode": 24,
+  "versionName": "2026.12.30a",
   "apkUrl": "https://github.com/hayatotsui-DF/barcode-count/raw/main/family-lock/FamilyLock.apk",
-  "notes": "Identify selected tablet: that tablet blinks its name and vibrates so you can verify each kid's device."
+  "notes": "Identify and lock warning now blink once only, no repeated flashing."
 }
